@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+# Your photos and everything made from them stay on your computer
+data/photos/*
+!data/photos/.gitkeep
+data/train/
+data/selection.json
+output/
+results/
+*.safetensors

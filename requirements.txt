@@ -1,0 +1,5 @@
+mflux==0.25.0
+pillow-heif
+# for the notebooks
+ipykernel
+nbconvert

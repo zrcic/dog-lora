@@ -1,0 +1,13 @@
+{
+  "trigger": "sks dog",
+  "photos": [
+    { "file": "photo-01.jpg", "crop": null, "caption": "a photo of {trigger} standing on green grass, full body, side view, daylight" },
+    { "file": "photo-02.heic", "crop": [0.08, 0.26, 0.72, 0.76], "caption": "a photo of {trigger} sitting on a wooden floor, looking up at the camera, seen from above" },
+    { "file": "photo-03.png", "crop": null, "caption": "a close-up photo of {trigger} lying on a red sofa, looking to the side" }
+  ],
+  "previews": [
+    "a photo of {trigger} running on a beach",
+    "a close-up portrait of {trigger} wearing a blue scarf in the snow",
+    "a photo of a dog running on a beach"
+  ]
+}
