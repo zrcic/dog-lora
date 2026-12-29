@@ -66,3 +66,7 @@ mise exec -- python src/export_to_comfyui.py output/run1/checkpoints/0000750_che
 **Don't skip step 6.** mflux 0.25.0 and ComfyUI 0.46.4 use a different name for one type of layer. Without the export script, ComfyUI skips 5 of the 100 layers and only writes `lora key not loaded` in its log.
 
 With another number of photos, change `num_epochs` in `configs/train.json`: steps = photos × epochs.
+
+## License
+
+[MIT](LICENSE) for the code in this repository. The model, mflux and ComfyUI have their own licenses.
